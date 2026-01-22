@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-cream-50 text-sage-800 antialiased;
+  }
+}
+
+@layer components {
+  .prose h1 {
+    @apply text-3xl font-bold text-sage-900 mb-6;
+  }
+  
+  .prose h2 {
+    @apply text-2xl font-semibold text-sage-900 mt-8 mb-4;
+  }
+  
+  .prose h3 {
+    @apply text-xl font-semibold text-sage-900 mt-6 mb-3;
+  }
+  
+  .prose p {
+    @apply text-sage-700 leading-relaxed mb-4;
+  }
+  
+  .prose ul {
+    @apply list-disc list-inside mb-4 space-y-2;
+  }
+  
+  .prose ol {
+    @apply list-decimal list-inside mb-4 space-y-2;
+  }
+  
+  .prose li {
+    @apply text-sage-700;
+  }
+  
+  .prose strong {
+    @apply font-semibold text-sage-900;
+  }
+  
+  .prose a {
+    @apply text-sage-600 underline hover:text-sage-800 transition-colors;
+  }
+  
+  .prose blockquote {
+    @apply border-l-4 border-sage-300 pl-4 italic text-sage-600 my-4;
+  }
+}
